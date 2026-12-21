@@ -13,7 +13,7 @@ Homebrew tap for [GBerghoff](https://github.com/GBerghoff)'s CLI tools.
 
 ```bash
 brew install GBerghoff/tap/envdiff
-brew install --cask GBerghoff/tap/es9s
-brew install --cask GBerghoff/tap/keystat
-brew install --cask GBerghoff/tap/whyhttps
+brew install GBerghoff/tap/es9s
+brew install GBerghoff/tap/keystat
+brew install GBerghoff/tap/whyhttps
 ```

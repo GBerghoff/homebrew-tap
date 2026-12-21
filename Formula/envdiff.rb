@@ -5,21 +5,21 @@
 class Envdiff < Formula
   desc "CLI tool to snapshot and diff environments - helping find the differences that matter"
   homepage "https://github.com/GBerghoff/envdiff"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_darwin_amd64.tar.gz"
-      sha256 "c9efcdb5cbf3c117d822d11c16130481f0c8ade7cbb54875f9f27204e265cec6"
+      url "https://github.com/GBerghoff/envdiff/releases/download/v1.1.0/envdiff_1.1.0_darwin_amd64.tar.gz"
+      sha256 "aa2d145ae67ac013c2dfcf90d810998b1d93d1f5bfb9f9070ea63d8e97574dce"
 
       define_method(:install) do
         bin.install "envdiff"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_darwin_arm64.tar.gz"
-      sha256 "251677a6bb2b12449d5be50b517da3fb1fe47859213f8de62a6e1cdd32ff6b19"
+      url "https://github.com/GBerghoff/envdiff/releases/download/v1.1.0/envdiff_1.1.0_darwin_arm64.tar.gz"
+      sha256 "642fd8dcf39bedb5127cacf25bdd04ace554401ec036e77bd865fb584fcd8974"
 
       define_method(:install) do
         bin.install "envdiff"
@@ -29,15 +29,15 @@ class Envdiff < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_linux_amd64.tar.gz"
-      sha256 "c0205121f92d1ae9b61d67f2bd7d554a7acbc6f281ec1dc439b83891bcd0d8f0"
+      url "https://github.com/GBerghoff/envdiff/releases/download/v1.1.0/envdiff_1.1.0_linux_amd64.tar.gz"
+      sha256 "3999dcb633ed05d31647cd9b152982ed4e55c49fbc011b7ed405418a91908998"
       define_method(:install) do
         bin.install "envdiff"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_linux_arm64.tar.gz"
-      sha256 "5270f3fa850e8c28789a711267b1ee87ba0e4e08073d310e62d10da0cfed5e8c"
+      url "https://github.com/GBerghoff/envdiff/releases/download/v1.1.0/envdiff_1.1.0_linux_arm64.tar.gz"
+      sha256 "4ba2edde454d52cf726d354fde31279407594a38a89dd192b8f4868a30d5da43"
       define_method(:install) do
         bin.install "envdiff"
       end
